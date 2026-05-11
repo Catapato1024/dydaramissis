@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aramis4</title>
+
+  <!-- CSS principal -->
+  <link rel="stylesheet" href="css/estilos.css" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Raleway:wght@500;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+  />
+</head>
+<body>
+  <!-- MENÚ LATERAL -->
+  <aside class="sidebar">
+    <div class="logo-area">
+      <img src="img/aramislg.png" alt="Aramis" class="logo-img">
+      <div class="logo-texto">
+        <span class="logo-titulo">Sistema Aramis 4.0</span>
+        <span class="logo-version">Versión 1.0</span>
+      </div>
+      <button id="sidebar-toggle" class="sidebar-toggle-btn" title="Colapsar menú">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+    </div>
+
+    <ul class="menu">
+      <!-- ARCHIVOS -->
+      <li class="menu-item">
+        <div class="menu-header">
+          <div class="header-left">
+            <i class="fa-solid fa-folder-open"></i>
+            <span>Archivos</span>
+          </div>
+          <i class="fa-solid fa-chevron-right arrow"></i>
+        </div>
+        <ul class="submenu">
+          <li data-section="abm_clientes">
+            <i class="fa-solid fa-user"></i> ABM Clientes
+          </li>
+
+          <!-- 🔹 NUEVO: ABM ARTÍCULOS -->
+          <li data-section="abm_articulos">
+            <i class="fa-solid fa-boxes-stacked"></i> ABM Artículos
+          </li>
+
+          <li data-section="abm_equipos">
+            <i class="fa-solid fa-laptop-code"></i> ABM Tipos de Equipos
+          </li>
+          <li data-section="abm_marcas">
+            <i class="fa-solid fa-tags"></i> ABM Marcas
+          </li>
+          <li data-section="abm_departamentos">
+            <i class="fa-solid fa-sitemap"></i> ABM Departamentos
+          </li>
+          <li data-section="abm_proveedores">
+            <i class="fa-solid fa-truck"></i> ABM Proveedores
+          </li>
+          <li data-section="abm_vendedores">
+            <i class="fa-solid fa-user-tie"></i> ABM Vendedores
+          </li>
+          <li data-section="abm_condiciones_iva">
+            <i class="fa-solid fa-file-invoice"></i> ABM Condición IVA
+          </li>
+          <li data-section="abm_listas_precios">
+            <i class="fa-solid fa-list-ol"></i> ABM Listas de Precios
+          </li>
+        </ul>
+      </li>
+
+      <!-- GESTIÓN -->
+      <li class="menu-item">
+        <div class="menu-header">
+          <div class="header-left">
+            <i class="fa-solid fa-chart-line"></i>
+            <span>Gestión</span>
+          </div>
+          <i class="fa-solid fa-chevron-right arrow"></i>
+        </div>
+        <ul class="submenu">
+          <li class="submenu-label">Comprobantes</li>
+
+          <li class="submenu-group">
+            <div class="submenu-group-header">
+              <div class="header-left">
+                <i class="fa-solid fa-arrow-up-right-dots"></i>
+                <span>Ventas</span>
+              </div>
+              <i class="fa-solid fa-chevron-right submenu-arrow"></i>
+            </div>
+            <ul class="submenu-nested">
+              <li data-section="venta_facturas">
+                <i class="fa-solid fa-file-invoice-dollar"></i> Facturas
+              </li>
+              <li data-section="venta_ncredito">
+                <i class="fa-solid fa-file-circle-minus"></i> N. Crédito
+              </li>
+              <li data-section="venta_recibos">
+                <i class="fa-solid fa-receipt"></i> Recibos
+              </li>
+              <li data-section="venta_presupuesto">
+                <i class="fa-solid fa-file-lines"></i> Presupuestos
+              </li>
+            </ul>
+          </li>
+
+          <li class="submenu-group">
+            <div class="submenu-group-header">
+              <div class="header-left">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span>Compras</span>
+              </div>
+              <i class="fa-solid fa-chevron-right submenu-arrow"></i>
+            </div>
+            <ul class="submenu-nested">
+              <li data-section="compra_facturas">
+                <i class="fa-solid fa-file-invoice-dollar"></i> Facturas
+              </li>
+              <li data-section="compra_ncredito">
+                <i class="fa-solid fa-file-circle-minus"></i> N. Crédito
+              </li>
+              <li data-section="compra_recibos">
+                <i class="fa-solid fa-receipt"></i> Recibos
+              </li>
+            </ul>
+          </li>
+
+          <li class="submenu-label">Gestión</li>
+          <li data-section="caja_diaria">
+            <i class="fa-solid fa-cash-register"></i> Caja
+          </li>
+          <li data-section="balance">
+            <i class="fa-solid fa-scale-balanced"></i> Balance
+          </li>
+          <li data-section="listado_ventas">
+            <i class="fa-solid fa-scroll"></i> Listado Ventas
+          </li>
+          <li data-section="listado_compras">
+            <i class="fa-solid fa-scroll"></i> Listado Compras
+          </li>
+        </ul>
+      </li>
+
+      <!-- SISTEMA -->
+      <li class="menu-item">
+        <div class="menu-header">
+          <div class="header-left">
+            <i class="fa-solid fa-gear"></i>
+            <span>Sistema</span>
+          </div>
+          <i class="fa-solid fa-chevron-right arrow"></i>
+        </div>
+        <ul class="submenu">
+          <li data-section="monedas">
+            <i class="fa-solid fa-coins"></i> Monedas
+          </li>
+        </ul>
+      </li>
+
+      <!-- CUENTAS -->
+      <li class="menu-item">
+        <div class="menu-header">
+          <div class="header-left">
+            <i class="fa-solid fa-building-columns"></i>
+            <span>Cuentas</span>
+          </div>
+          <i class="fa-solid fa-chevron-right arrow"></i>
+        </div>
+        <ul class="submenu">
+          <li data-section="cc_clientes">
+            <i class="fa-solid fa-user-clock"></i> Cta. Cte. Clientes
+          </li>
+          <li data-section="cc_proveedores">
+            <i class="fa-solid fa-truck-clock"></i> Cta. Cte. Proveedores
+          </li>
+          <li data-section="cc_bancario">
+            <i class="fa-solid fa-landmark"></i> Cta. Cte. Bancario
+          </li>
+          <li data-section="abm_cuentas_bancarias">
+            <i class="fa-solid fa-piggy-bank"></i> ABM Cuentas Bancarias
+          </li>
+        </ul>
+      </li>
+
+      <!-- TALLER -->
+      <li class="menu-item">
+        <div class="menu-header">
+          <div class="header-left">
+            <i class="fa-solid fa-screwdriver-wrench"></i>
+            <span>Taller</span>
+          </div>
+          <i class="fa-solid fa-chevron-right arrow"></i>
+        </div>
+        <ul class="submenu">
+          <li data-section="taller_ingreso">
+            <i class="fa-solid fa-right-to-bracket"></i> Ingreso Equipos
+          </li>
+          <li data-section="taller_administracion">
+            <i class="fa-solid fa-clipboard-list"></i> Administración
+          </li>
+        </ul>
+      </li>
+    </ul>
+  </aside>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="contenido">
+    <header class="topbar">
+      <div class="topbar-titulo">
+        <span class="topbar-modulo" id="topbar-modulo">Sistema Aramis</span>
+        <span class="topbar-seccion" id="topbar-seccion"></span>
+      </div>
+      <div class="user-info">
+        <!-- Terminal / sucursal -->
+        <span class="sucursal-label">
+          <i class="fa-solid fa-desktop"></i>
+          <span id="sucursal-text">Terminal ?</span>
+        </span>
+
+        <span class="separator">|</span>
+
+        <!-- Usuario -->
+        <span class="user-label">
+          <i class="fa-solid fa-circle-user"></i>
+          <span id="user-nombre">Usuario</span>
+        </span>
+
+        <!-- Salir -->
+        <button id="btn-logout" class="btn-logout" title="Cerrar sesión">
+          <i class="fa-solid fa-right-from-bracket"></i>
+        </button>
+      </div>
+    </header>
+
+    <section id="contenido">
+      <div class="card">
+        <h2>Bienvenido</h2>
+        <p>Selecciona una opción del menú lateral para comenzar.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- Módulos JS -->
+  <script src="js/abm_departamentos.js?v=2"></script>
+  <script src="js/abm_proveedores.js?v=4"></script>
+  <script src="js/venta_facturas.js?v=18"></script>
+  <script src="js/venta_ncredito.js?v=1"></script>
+  <script src="js/venta_recibos.js?v=2"></script>
+  <script src="js/compra_facturas.js?v=5"></script>
+  <script src="js/compra_ncredito.js?v=1"></script>
+  <script src="js/compra_recibos.js?v=3"></script>
+  <script src="js/abm_clientes.js?v=13"></script>
+  <script src="js/abm_articulos.js?v=18"></script>
+  <script src="js/abm_marcas.js?v=5"></script>
+  <script src="js/abm_equipos.js?v=5"></script>
+  <script src="js/abm_monedas.js?v=2"></script>
+  <script src="js/abm_vendedores.js"></script>
+  <script src="js/abm_condiciones_iva.js"></script>
+  <script src="js/abm_listas_precios.js"></script>
+  <script src="js/abm_cuentas_bancarias.js"></script>
+  <script src="js/cc_clientes.js?v=4"></script>
+  <script src="js/cc_proveedores.js?v=4"></script>
+  <script src="js/cc_bancario.js"></script>
+  <script src="js/taller_ingreso.js"></script>
+  <script src="js/taller_administracion.js"></script>
+  <script src="js/caja_diaria.js?v=5"></script>
+  <script src="js/listado_comprobantes.js"></script>
+  <script src="js/listado_compras.js?v=1"></script>
+  <script type="module" src="js/menu.js"></script>
+</body>
+</html>
